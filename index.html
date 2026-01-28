@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copper Clawd — Moving & Talking to You</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Copper Clawd — Moving & Talking to You</h1>
+    </header>
+
+    <main class="main">
+      <section class="doll-section">
+        <div class="doll-wrap" aria-hidden="true">
+          <img src="copperclawd.png" alt="Copper Clawd" class="doll-img" id="copperClawd" />
+        </div>
+      </section>
+
+      <section class="terminal-section">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">copperclawd@assistant:~</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-output" id="terminalOutput"></div>
+            <div class="terminal-prompt">
+              <span class="prompt-prefix">$</span>
+              <span class="prompt-cursor" id="terminalCursor">_</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-section">
+        <div class="speech-bubble" id="speechBubble">
+          <p id="speechText">Hey! I'm Copper Clawd. Type something and I'll talk back.</p>
+        </div>
+        <div class="chat-area">
+          <div class="messages" id="messages"></div>
+          <form class="input-row" id="chatForm">
+            <input type="text" id="userInput" placeholder="Say something to Copper Clawd..." autocomplete="off" />
+            <button type="submit" id="sendBtn">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
